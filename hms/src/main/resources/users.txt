@@ -1,0 +1,95 @@
+doctor,Dr Arjun Mehta,doctor1,doc123,Cardiology
+doctor,Dr Neha Sharma,doctor2,doc123,Neurology
+doctor,Dr Rohan Patel,doctor3,doc123,Orthopedics
+doctor,Dr Kavita Rao,doctor4,doc123,Dermatology
+doctor,Dr Aman Verma,doctor5,doc123,Pediatrics
+doctor,Dr Pooja Iyer,doctor6,doc123,Oncology
+doctor,Dr Suresh Nair,doctor7,doc123,Gynecology
+doctor,Dr Ankit Singh,doctor8,doc123,Psychiatry
+doctor,Dr Rahul Khanna,doctor9,doc123,ENT
+doctor,Dr Sneha Kulkarni,doctor10,doc123,Ophthalmology
+doctor,Dr Mohit Jain,doctor11,doc123,Radiology
+doctor,Dr Anjali Deshpande,doctor12,doc123,Anesthesiology
+doctor,Dr Vikram Malhotra,doctor13,doc123,Urology
+doctor,Dr Swati Banerjee,doctor14,doc123,Nephrology
+doctor,Dr Kunal Aggarwal,doctor15,doc123,Gastroenterology
+staff,Rahul Verma,staff1,staff123,Reception
+staff,Anita Singh,staff2,staff123,Nursing
+staff,Suresh Kumar,staff3,staff123,Billing
+staff,Priya Nair,staff4,staff123,Pharmacy
+staff,Manoj Patel,staff5,staff123,Lab
+staff,Ritu Sharma,staff6,staff123,Radiology
+staff,Amit Joshi,staff7,staff123,ICU
+staff,Sonal Mehta,staff8,staff123,Nursing
+staff,Deepak Yadav,staff9,staff123,Maintenance
+staff,Neelam Gupta,staff10,staff123,Administration
+staff,Vinayak Kulkarni,staff11,staff123,Security
+staff,Pallavi Desai,staff12,staff123,Reception
+staff,Rakesh Mishra,staff13,staff123,Lab
+staff,Sunita Chavan,staff14,staff123,Nursing
+staff,Nikhil Patil,staff15,staff123,Pharmacy
+staff,Meena Iyer,staff16,staff123,Billing
+staff,Sachin Sawant,staff17,staff123,ICU
+staff,Komal Shah,staff18,staff123,Radiology
+staff,Pradeep Rao,staff19,staff123,Maintenance
+staff,Kiran Joshi,staff20,staff123,Administration
+staff,Ajay Thakur,staff21,staff123,Security
+staff,Pooja Kulkarni,staff22,staff123,Nursing
+staff,Ramesh Solanki,staff23,staff123,Lab
+staff,Shweta Kapoor,staff24,staff123,Reception
+staff,Sanjay Malhotra,staff25,staff123,Billing
+staff,Aarti Pandey,staff26,staff123,Pharmacy
+staff,Imran Sheikh,staff27,staff123,ICU
+staff,Nandini Ghosh,staff28,staff123,Administration
+staff,Harish Bansal,staff29,staff123,Maintenance
+staff,Divya Arora,staff30,staff123,Nursing
+patient,Amit Kumar,patient1,patient123,Hypertension
+patient,Sunita Devi,patient2,patient123,Diabetes
+patient,Rahul Singh,patient3,patient123,Asthma
+patient,Priya Sharma,patient4,patient123,Arthritis
+patient,Rakesh Patel,patient5,patient123,Migraine
+patient,Anjali Mehta,patient6,patient123,Thyroid Disorder
+patient,Vikas Yadav,patient7,patient123,Back Pain
+patient,Neha Gupta,patient8,patient123,Anemia
+patient,Deepak Mishra,patient9,patient123,Gastritis
+patient,Kavita Joshi,patient10,patient123,Skin Allergy
+patient,Manoj Verma,patient11,patient123,Hypertension
+patient,Sonal Kulkarni,patient12,patient123,Diabetes
+patient,Rohit Malhotra,patient13,patient123,Fracture
+patient,Swati Deshpande,patient14,patient123,Depression
+patient,Ashok Nair,patient15,patient123,Asthma
+patient,Pooja Iyer,patient16,patient123,Migraine
+patient,Sanjay Patil,patient17,patient123,Back Pain
+patient,Meena Shah,patient18,patient123,Anemia
+patient,Nitin Agarwal,patient19,patient123,Gastritis
+patient,Ritu Saxena,patient20,patient123,Thyroid Disorder
+patient,Karan Arora,patient21,patient123,Hypertension
+patient,Divya Bansal,patient22,patient123,Diabetes
+patient,Alok Pandey,patient23,patient123,Asthma
+patient,Pallavi Joshi,patient24,patient123,Arthritis
+patient,Sameer Khan,patient25,patient123,Migraine
+patient,Shilpa Rao,patient26,patient123,Skin Allergy
+patient,Rajesh Gupta,patient27,patient123,Fracture
+patient,Namita Kulkarni,patient28,patient123,Depression
+patient,Vivek Mishra,patient29,patient123,Back Pain
+patient,Anita Verma,patient30,patient123,Gastritis
+patient,Harsh Vardhan,patient31,patient123,Hypertension
+patient,Rekha Singh,patient32,patient123,Diabetes
+patient,Mukesh Yadav,patient33,patient123,Asthma
+patient,Tina Mehta,patient34,patient123,Anemia
+patient,Suresh Patil,patient35,patient123,Back Pain
+patient,Priyesh Shah,patient36,patient123,Migraine
+patient,Neelam Gupta,patient37,patient123,Thyroid Disorder
+patient,Akash Jain,patient38,patient123,Gastritis
+patient,Prachi Kulkarni,patient39,patient123,Skin Allergy
+patient,Vinod Rao,patient40,patient123,Fracture
+patient,Nisha Kapoor,patient41,patient123,Depression
+patient,Rahul Soni,patient42,patient123,Hypertension
+patient,Smita Joshi,patient43,patient123,Diabetes
+patient,Aman Choudhary,patient44,patient123,Asthma
+patient,Renu Mishra,patient45,patient123,Anemia
+patient,Sachin Pawar,patient46,patient123,Back Pain
+patient,Pankaj Malhotra,patient47,patient123,Migraine
+patient,Kritika Arora,patient48,patient123,Gastritis
+patient,Mahesh Nair,patient49,patient123,Thyroid Disorder
+patient,Isha Verma,patient50,patient123,Skin Allergy

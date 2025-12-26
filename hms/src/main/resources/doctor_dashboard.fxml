@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.chart.*?>
+
+<VBox spacing="15" alignment="CENTER"
+      xmlns="http://javafx.com/javafx/17"
+      xmlns:fx="http://javafx.com/fxml"
+      fx:controller="hospital.controller.DoctorDashboardController">
+
+    <Label fx:id="nameLabel" style="-fx-font-size: 18px; -fx-font-weight: bold;"/>
+    <Label fx:id="specializationLabel"/>
+
+    <Separator/>
+
+    <Label text="Patient Distribution"/>
+    <PieChart fx:id="diseaseChart" prefWidth="400"/>
+
+    <Button text="Logout"/>
+
+</VBox>
